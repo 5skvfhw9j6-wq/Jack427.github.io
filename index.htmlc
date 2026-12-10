@@ -1,0 +1,241 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Jack | Algorithmic Trading Research</title>
+
+    <meta name="description" content="Independent algorithmic trading research and development focused on precious metals, systematic strategies and demo trading.">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #0b1220;
+            color: #f4f7fb;
+            line-height: 1.7;
+        }
+
+        header {
+            padding: 25px 8%;
+            border-bottom: 1px solid #26364d;
+        }
+
+        header h2 {
+            color: #78d6c6;
+            letter-spacing: 2px;
+            font-size: 17px;
+        }
+
+        .hero {
+            padding: 100px 8% 80px;
+            background: linear-gradient(135deg, #10243b, #0b1220);
+        }
+
+        .hero small {
+            color: #78d6c6;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            font-weight: bold;
+        }
+
+        .hero h1 {
+            font-size: clamp(40px, 7vw, 72px);
+            line-height: 1.1;
+            margin: 20px 0;
+        }
+
+        .hero p {
+            color: #a9b6c9;
+            max-width: 700px;
+            font-size: 19px;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 60px 25px;
+        }
+
+        h2 {
+            font-size: 28px;
+            margin-bottom: 18px;
+        }
+
+        .intro {
+            color: #a9b6c9;
+            max-width: 800px;
+            margin-bottom: 35px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #121d30;
+            border: 1px solid #26364d;
+            border-radius: 12px;
+            padding: 25px;
+        }
+
+        .card h3 {
+            color: #78d6c6;
+            margin-bottom: 12px;
+        }
+
+        .card p {
+            color: #a9b6c9;
+        }
+
+        .safety {
+            background: #121d30;
+            border: 1px solid #78d6c6;
+            border-radius: 12px;
+            padding: 30px;
+            margin-top: 40px;
+        }
+
+        .safety h2 {
+            color: #78d6c6;
+        }
+
+        .safety p {
+            color: #a9b6c9;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            border-top: 1px solid #26364d;
+            color: #a9b6c9;
+            font-size: 14px;
+        }
+
+        @media(max-width: 600px) {
+            .hero {
+                padding: 70px 7%;
+            }
+
+            .container {
+                padding: 45px 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h2>JACK | TRADING RESEARCH</h2>
+</header>
+
+<section class="hero">
+    <small>Independent Research Project</small>
+
+    <h1>Algorithmic<br>Metals Trading</h1>
+
+    <p>
+        Researching and developing systematic trading strategies
+        for precious metals using market data, quantitative analysis,
+        automated testing and disciplined risk management.
+    </p>
+</section>
+
+<section class="container">
+
+    <h2>About the Project</h2>
+
+    <p class="intro">
+        This independent project focuses on the research and development
+        of algorithmic trading systems. The objective is to investigate
+        market behaviour, develop measurable trading strategies and
+        evaluate their performance under realistic trading conditions.
+    </p>
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>Markets</h3>
+            <p>
+                Gold, silver, platinum and palladium.
+                Research focuses on precious-metals market behaviour
+                and intraday opportunities.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Strategy Development</h3>
+            <p>
+                Technical indicators, trend analysis, breakout
+                strategies, momentum research and historical backtesting.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Risk Management</h3>
+            <p>
+                Position sizing, portfolio exposure limits,
+                stop-loss logic, drawdown controls and trading-session
+                restrictions.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Technology</h3>
+            <p>
+                Python-based research infrastructure, historical
+                market data analysis and cTrader demo connectivity
+                exploration.
+            </p>
+        </div>
+
+    </div>
+
+    <div class="safety">
+        <h2>Demo Trading & Safety</h2>
+
+        <p>
+            This is a private research and development project.
+            Broker connectivity is intended for market data retrieval,
+            strategy testing and simulated execution using demo accounts.
+        </p>
+
+        <br>
+
+        <p>
+            <strong>Live trading is disabled.</strong>
+            This project does not provide investment advice,
+            manage third-party funds or offer financial services.
+            Backtesting and simulated results do not guarantee
+            future performance.
+        </p>
+
+        <br>
+
+        <p>
+            Contracts for difference and leveraged financial
+            instruments involve substantial risk and can result
+            in losses.
+        </p>
+    </div>
+
+</section>
+
+<footer>
+    © 2026 Jack | Independent Algorithmic Trading Research
+    <br>
+    Personal research and development project.
+</footer>
+
+</body>
+</html>
